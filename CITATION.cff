@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper below.
+title: "Natural Inflation with non-minimal couplings: metric vs. Palatini"
+type: software
+license: MIT
+authors:
+  - {family-names: Suárez Reyes, given-names: Andrés Felipe}
+preferred-citation:
+  type: article
+  title: "A general criterion to compare metric and Palatini formulations with arbitrary non-minimal couplings: the case of Natural Inflation"
+  authors:
+    - {family-names: Suárez Reyes, given-names: Andrés Felipe}
+    - {family-names: Beltrán Almeida, given-names: Juan P.}
+  year: 2026
+  url: "https://arxiv.org/abs/2610.28662"
